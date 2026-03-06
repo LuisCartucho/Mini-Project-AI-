@@ -1,0 +1,27 @@
+STEP 1 – Start Ollama
+
+Open Terminal 1:
+
+ollama serve
+
+Leave it running.
+
+----------------------------------------------------------
+
+STEP 2 – Start Backend (FastAPI)
+
+Open Terminal 2:
+
+cd backend
+.venv\Scripts\activate
+python -m uvicorn main:app --reload
+
+----------------------------------------------------------
+
+STEP 3 – Start Frontend (React)
+
+Open Terminal 3:
+
+cd frontend
+npm run dev
+
